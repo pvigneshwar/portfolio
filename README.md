@@ -1,4 +1,4 @@
-# Vigneshwar P — Dark Technical Portfolio
+# Vigneshwar P — Portfolio
 
 A GitHub Pages-ready personal portfolio with a professional dark theme, lightweight technical graphics and Android-friendly animations.
 
